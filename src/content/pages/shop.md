@@ -60,8 +60,8 @@ pageSections:
     subtext: >-
       stockings, candy canes, snowmen and gingerbread, plus the knotted angels.
       our busiest little corner, and it fills up fast, so get in early.
-    enquiryEmail: info@bandhan.co.nz
-    enquiryText: enquire about this
+    linkToProduct: true
+    showPhotoGallery: false
     footnote: >-
       **ordering for christmas?** get in touch by the end of october and we will
       make sure it is under the tree in time.
@@ -84,8 +84,8 @@ pageSections:
       hand knitted with chunky yarn — no needles for the big pieces, just hands
       and a lot of wool. blankets, throws and a small menagerie of stuffies, all
       made to order.
-    enquiryEmail: info@bandhan.co.nz
-    enquiryText: enquire about this
+    linkToProduct: true
+    showPhotoGallery: false
     footnote: >-
       the photos are just a few we have made — everything comes in whatever
       colours you like. tell us what you are after and we will price it and send
@@ -108,8 +108,8 @@ pageSections:
     subtext: >-
       knotted from soft cotton rope. lovely for new babies, birthdays, weddings,
       or a shelf that needs something soft on it.
-    enquiryEmail: info@bandhan.co.nz
-    enquiryText: enquire about this
+    linkToProduct: true
+    showPhotoGallery: false
     footnote: >-
       prices are a guide for the standard size. larger pieces, extra names and
       custom colours are all possible — just ask.

@@ -14,16 +14,6 @@
       "name": "shop",
       "path": "/shop/",
       "children": []
-    },
-    {
-      "name": "gallery",
-      "path": "/gallery/",
-      "children": []
-    },
-    {
-      "name": "our story",
-      "path": "/about/",
-      "children": []
     }
   ],
   "buttonSections": [
@@ -31,7 +21,7 @@
       "_component": "building-blocks/core-elements/button",
       "text": "get in touch",
       "hideText": false,
-      "link": "/contact/",
+      "link": "/#get-in-touch",
       "iconName": "",
       "iconPosition": "before",
       "variant": "primary",

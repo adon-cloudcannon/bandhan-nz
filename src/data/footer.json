@@ -13,16 +13,8 @@
       "path": "/shop/"
     },
     {
-      "name": "gallery",
-      "path": "/gallery/"
-    },
-    {
-      "name": "our story",
-      "path": "/about/"
-    },
-    {
       "name": "get in touch",
-      "path": "/contact/"
+      "path": "/#get-in-touch"
     }
   ],
   "socials": [

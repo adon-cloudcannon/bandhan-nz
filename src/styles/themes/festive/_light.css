@@ -99,6 +99,11 @@
 
   --color-state-hover: rgb(250 245 236 / 0.1);
   --color-state-active: rgb(250 245 236 / 0.16);
+
+  /* The required-field marker is drawn in the danger colour, which is a deep
+     red and vanishes against a claret band. A blush reads on both bands. */
+  --color-danger: var(--wine-200);
+  --color-error: var(--color-danger);
 }
 
 /* Heroes run claret, calls to action run pine, so each page opens red and

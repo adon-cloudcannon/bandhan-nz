@@ -8,7 +8,8 @@ Built on the CloudCannon [Astro Component Starter](https://github.com/CloudCanno
 
 | What                                                   | Where                                                    |
 | ------------------------------------------------------ | -------------------------------------------------------- |
-| Page content (home, shop, gallery, our story, contact) | `src/content/pages/*.md`                                 |
+| Page content (home, shop)                              | `src/content/pages/*.md`                                 |
+| Product pages (one per catalogue entry)                | `src/pages/products/[id].astro`                          |
 | **The product catalogue**                              | `src/data/products.json`                                 |
 | Header, footer and SEO settings                        | `src/data/*.json`                                        |
 | Product photos                                         | `src/assets/images/bandhan/products/`                    |
@@ -110,7 +111,21 @@ Two details worth knowing if you write another season:
 - **Overlay tokens.** Anything sitting on a photograph (product badges, the photo-strip arrows and dots, the gallery caption scrim) reads from `--color-badge-*`, `--color-control-*`, `--color-on-scrim` and `--color-scrim-rgb` rather than raw palette values, so a season swap reaches them too.
 - **Stripes only on band edges.** `--peppermint-stripe` is a `repeating-linear-gradient` applied to `::before` and `::after` on the deep bands, and to the divider rule. The header and footer deliberately have none: a stripe there would butt against the neighbouring band's stripe, and because each element phases its own diagonal from its own box, the two rows meet at a visible jog rather than running through.
 
-The journal (`/blog/`) is wired up but empty, and is not linked from the navigation. Add an `.mdx` file to `src/content/blog/` to start it.
+## Pages
+
+The site is deliberately small:
+
+| Route | What it is |
+| --- | --- |
+| `/` | hero, the story, a rotating set of featured products with a view-all, and the contact form |
+| `/shop/` | every product as a card, grouped by collection; each card links to its product page |
+| `/products/<id>/` | one page per catalogue entry, generated from `products.json`: photo carousel, price, description, enquiry button, and more from the same collection |
+| `/thanks/` | where the contact form redirects on success (`noindex`) |
+| `/404` | not found |
+
+**The contact form is not wired to a backend yet.** It posts to `/thanks/`, which only works once a form handler is in place (CloudCannon Forms, Netlify Forms, Formspree or similar). Until then the email address and social links sit directly beside it in the same section, so the section still works. Wiring it is a change to `formAction` on the `cta-form` section in `src/content/pages/index.md`, plus whatever attributes the chosen handler needs.
+
+Product cards that link to their page do not render the photo strip or an enquiry link: an anchor cannot contain other links or buttons without trapping the keyboard. Those live on the product page instead, which is what `linkToProduct` switches.
 
 ---
 
