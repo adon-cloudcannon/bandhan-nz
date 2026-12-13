@@ -155,14 +155,6 @@ _select_data:
       name: halloween ghost
     - id: individual-macrame-doll
       name: individual macrame doll
-    - id: framed-doll
-      name: framed doll
-    - id: posable-doll
-      name: posable doll
-    - id: standing-doll
-      name: standing doll
-    - id: large-wall-hanging
-      name: large wall hanging
   icons:
     - id: academic-cap
       name: Academic Cap

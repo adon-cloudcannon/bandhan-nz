@@ -351,66 +351,6 @@
           "alt": "a macrame doll with dusty pink and taupe cotton fringing"
         }
       ]
-    },
-    {
-      "id": "framed-doll",
-      "name": "framed doll",
-      "price": "$30",
-      "description": "a doll mounted in a white frame, with a name in beads.",
-      "badge": "personalised",
-      "collection": "macrame",
-      "featured": true,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/framed-doll.jpg",
-          "alt": "a pink macrame doll mounted in a white picture frame with a beaded name banner"
-        }
-      ]
-    },
-    {
-      "id": "posable-doll",
-      "name": "posable doll",
-      "price": "$30",
-      "description": "bendy arms and legs, so she can sit wherever you like.",
-      "badge": "",
-      "collection": "macrame",
-      "featured": false,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/posable-doll.jpg",
-          "alt": "a posable macrame doll in a pink petal skirt sitting on a wooden table"
-        }
-      ]
-    },
-    {
-      "id": "standing-doll",
-      "name": "standing doll",
-      "price": "$35",
-      "description": "stands on her own, straw hat and tiny basket included.",
-      "badge": "",
-      "collection": "macrame",
-      "featured": true,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/standing-doll.jpg",
-          "alt": "a standing macrame doll in a blue dress wearing a woven sun hat"
-        }
-      ]
-    },
-    {
-      "id": "large-wall-hanging",
-      "name": "large wall hanging",
-      "price": "$60",
-      "description": "two figures in a gold hoop — our most given wedding gift.",
-      "badge": "personalised",
-      "collection": "macrame",
-      "featured": true,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/forever-love-wall-hanging.jpg",
-          "alt": "a macrame wall hanging of two figures holding a heart, framed in a gold hoop"
-        }
-      ]
     }
   ]
 }
