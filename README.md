@@ -6,17 +6,17 @@ Built on the CloudCannon [Astro Component Starter](https://github.com/CloudCanno
 
 ## Where things live
 
-| What                                                   | Where                                                    |
-| ------------------------------------------------------ | -------------------------------------------------------- |
-| Page content (home, shop)                              | `src/content/pages/*.md`                                 |
-| Product pages (one per catalogue entry)                | `src/pages/products/[id].astro`                          |
-| **The product catalogue**                              | `src/data/products.json`                                 |
-| Header, footer and SEO settings                        | `src/data/*.json`                                        |
-| Product photos                                         | `src/assets/images/bandhan/products/`                    |
-| Logo mark (light and dark)                             | `src/assets/images/bandhan/`                             |
-| Brand colours                                          | `src/styles/variables/_colors.css`, `src/styles/themes/` |
-| Comfortaa font registration                            | `site-fonts.mjs`                                         |
-| House styles on top of the starter                     | `src/styles/_bandhan.css`                                |
+| What                                    | Where                                                    |
+| --------------------------------------- | -------------------------------------------------------- |
+| Page content (home, shop)               | `src/content/pages/*.md`                                 |
+| Product pages (one per catalogue entry) | `src/pages/products/[id].astro`                          |
+| **The product catalogue**               | `src/data/products.json`                                 |
+| Header, footer and SEO settings         | `src/data/*.json`                                        |
+| Product photos                          | `src/assets/images/bandhan/products/`                    |
+| Logo mark (light and dark)              | `src/assets/images/bandhan/`                             |
+| Brand colours                           | `src/styles/variables/_colors.css`, `src/styles/themes/` |
+| Comfortaa font registration             | `site-fonts.mjs`                                         |
+| House styles on top of the starter      | `src/styles/_bandhan.css`                                |
 
 Two page sections were built for this site and follow the starter's three-file pattern, so they are editable in CloudCannon like everything else:
 
@@ -115,13 +115,13 @@ Two details worth knowing if you write another season:
 
 The site is deliberately small:
 
-| Route | What it is |
-| --- | --- |
-| `/` | hero, the story, a rotating set of featured products with a view-all, and the contact form |
-| `/shop/` | every product as a card, grouped by collection; each card links to its product page |
+| Route             | What it is                                                                                                                                          |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`               | hero, the story, a rotating set of featured products with a view-all, and the contact form                                                          |
+| `/shop/`          | every product as a card, grouped by collection; each card links to its product page                                                                 |
 | `/products/<id>/` | one page per catalogue entry, generated from `products.json`: photo carousel, price, description, enquiry button, and more from the same collection |
-| `/thanks/` | where the contact form redirects on success (`noindex`) |
-| `/404` | not found |
+| `/thanks/`        | where the contact form redirects on success (`noindex`)                                                                                             |
+| `/404`            | not found                                                                                                                                           |
 
 **The contact form is not wired to a backend yet.** It posts to `/thanks/`, which only works once a form handler is in place (CloudCannon Forms, Netlify Forms, Formspree or similar). Until then the email address and social links sit directly beside it in the same section, so the section still works. Wiring it is a change to `formAction` on the `cta-form` section in `src/content/pages/index.md`, plus whatever attributes the chosen handler needs.
 

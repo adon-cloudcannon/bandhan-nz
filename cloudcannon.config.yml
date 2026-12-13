@@ -129,8 +129,6 @@ _select_data:
       name: knitted dinosaur
     - id: knitted-elf
       name: knitted elf
-    - id: knitted-gnomes
-      name: knitted gnomes
     - id: angel-tree-hanging
       name: individual angel tree hanging
     - id: small-christmas-ornaments

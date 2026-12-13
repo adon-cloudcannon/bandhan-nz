@@ -110,21 +110,6 @@
       "featured": true
     },
     {
-      "id": "knitted-gnomes",
-      "name": "knitted gnomes",
-      "price": "$15 – $25",
-      "description": "three sizes, chunky knit hats, absolutely no faces. a christmas favourite.",
-      "badge": "",
-      "collection": "christmas",
-      "featured": true,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/christmas-gnomes.jpg",
-          "alt": "three chunky knit gnomes with red and green pom pom hats"
-        }
-      ]
-    },
-    {
       "id": "angel-tree-hanging",
       "name": "individual angel tree hanging",
       "price": "$25",
