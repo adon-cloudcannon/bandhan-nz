@@ -129,14 +129,8 @@ _select_data:
       name: knitted dinosaur
     - id: knitted-elf
       name: knitted elf
-    - id: angel-tree-hanging
-      name: individual angel tree hanging
-    - id: small-christmas-ornaments
-      name: small christmas ornaments
     - id: tree-ornament-set
       name: tree ornament set
-    - id: large-angel-wall-hanging
-      name: large angel wall hanging
     - id: chunky-knit-blanket
       name: chunky knit blanket
     - id: knitted-bear
@@ -155,6 +149,12 @@ _select_data:
       name: halloween ghost
     - id: individual-macrame-doll
       name: individual macrame doll
+    - id: angel-tree-hanging
+      name: individual angel tree hanging
+    - id: large-angel-wall-hanging
+      name: large angel wall hanging
+    - id: small-christmas-ornaments
+      name: small christmas ornaments
   icons:
     - id: academic-cap
       name: Academic Cap

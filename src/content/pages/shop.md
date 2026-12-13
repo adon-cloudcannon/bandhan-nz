@@ -58,8 +58,8 @@ pageSections:
     eyebrow: christmas collection
     heading: stockings, snowmen and things for the tree
     subtext: >-
-      stockings, candy canes, snowmen and gingerbread, plus the knotted angels.
-      our busiest little corner, and it fills up fast, so get in early.
+      stockings, candy canes, snowmen and gingerbread, all knitted by hand. our
+      busiest little corner, and it fills up fast, so get in early.
     linkToProduct: true
     showPhotoGallery: false
     footnote: >-
@@ -104,10 +104,10 @@ pageSections:
   - _component: page-sections/commerce/product-grid
     sectionLabel: macrame collection
     eyebrow: macrame collection
-    heading: dolls, frames and wall hangings
+    heading: dolls, angels and tree ornaments
     subtext: >-
-      knotted from soft cotton rope. lovely for new babies, birthdays, weddings,
-      or a shelf that needs something soft on it.
+      knotted from soft cotton rope, with wooden beads and hoops. lovely for new
+      babies, weddings, and a tree that wants something softer on it.
     linkToProduct: true
     showPhotoGallery: false
     footnote: >-

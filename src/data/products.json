@@ -110,36 +110,6 @@
       "featured": true
     },
     {
-      "id": "angel-tree-hanging",
-      "name": "individual angel tree hanging",
-      "price": "$25",
-      "description": "cotton fringing, wooden wings and a tiny wooden heart.",
-      "badge": "made to order",
-      "collection": "christmas",
-      "featured": false,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/angel-tree-hanging.jpg",
-          "alt": "a small macrame angel with wooden wings, hanging from cotton cord"
-        }
-      ]
-    },
-    {
-      "id": "small-christmas-ornaments",
-      "name": "small christmas ornaments",
-      "price": "$6",
-      "description": "little wreaths for the tree, or for tying onto a gift.",
-      "badge": "stocking filler",
-      "collection": "christmas",
-      "featured": false,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/christmas-ornaments.jpg",
-          "alt": "six small macrame wreath ornaments in cream, blue, green and navy"
-        }
-      ]
-    },
-    {
       "id": "tree-ornament-set",
       "name": "tree ornament set",
       "price": "$40",
@@ -151,21 +121,6 @@
         {
           "source": "/src/assets/images/bandhan/products/tree-ornament-set.jpg",
           "alt": "a macrame angel and two woven wreaths arranged on a white background"
-        }
-      ]
-    },
-    {
-      "id": "large-angel-wall-hanging",
-      "name": "large angel wall hanging",
-      "price": "$60",
-      "description": "wide cotton wings on a gold hoop, for a door or a wall.",
-      "badge": "",
-      "collection": "christmas",
-      "featured": true,
-      "images": [
-        {
-          "source": "/src/assets/images/bandhan/products/angel-wall-hanging.jpg",
-          "alt": "a large macrame angel wall hanging with wide cream wings"
         }
       ]
     },
@@ -349,6 +304,51 @@
         {
           "source": "/src/assets/images/bandhan/products/macrame-doll-lilac.jpg",
           "alt": "a macrame doll with dusty pink and taupe cotton fringing"
+        }
+      ]
+    },
+    {
+      "id": "angel-tree-hanging",
+      "name": "individual angel tree hanging",
+      "price": "$25",
+      "description": "cotton fringing, wooden wings and a tiny wooden heart.",
+      "badge": "made to order",
+      "collection": "macrame",
+      "featured": false,
+      "images": [
+        {
+          "source": "/src/assets/images/bandhan/products/angel-tree-hanging.jpg",
+          "alt": "a small macrame angel with wooden wings, hanging from cotton cord"
+        }
+      ]
+    },
+    {
+      "id": "large-angel-wall-hanging",
+      "name": "large angel wall hanging",
+      "price": "$60",
+      "description": "wide cotton wings on a gold hoop, for a door or a wall.",
+      "badge": "",
+      "collection": "macrame",
+      "featured": true,
+      "images": [
+        {
+          "source": "/src/assets/images/bandhan/products/angel-wall-hanging.jpg",
+          "alt": "a large macrame angel wall hanging with wide cream wings"
+        }
+      ]
+    },
+    {
+      "id": "small-christmas-ornaments",
+      "name": "small christmas ornaments",
+      "price": "$6",
+      "description": "little wreaths for the tree, or for tying onto a gift.",
+      "badge": "stocking filler",
+      "collection": "macrame",
+      "featured": false,
+      "images": [
+        {
+          "source": "/src/assets/images/bandhan/products/christmas-ornaments.jpg",
+          "alt": "six small macrame wreath ornaments in cream, blue, green and navy"
         }
       ]
     }
