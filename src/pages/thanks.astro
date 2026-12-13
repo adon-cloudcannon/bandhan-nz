@@ -1,0 +1,64 @@
+---
+import Button from "@core-elements/button/Button.astro";
+import footerData from "@data/footer.json";
+import mainNavData from "@data/mainNav.json";
+import Page from "@layouts/Page.astro";
+import CustomSection from "@page-sections/builders/custom-section/CustomSection.astro";
+import Heading from "@core-elements/heading/Heading.astro";
+import Text from "@core-elements/text/Text.astro";
+---
+
+<Page
+  title="thank you"
+  description="your message is on its way to bandhan. we will come back to you shortly."
+  noindex={true}
+  mainNav={mainNavData}
+  footer={footerData}
+>
+  <CustomSection
+    maxContentWidth="md"
+    paddingHorizontal="lg"
+    paddingVertical="5xl"
+    backgroundColor="base"
+    class="thanks"
+  >
+    <Heading
+      level="h1"
+      size="xl"
+      alignmentHorizontal="center"
+    >
+      thank you, that is on its way
+    </Heading>
+    <Text
+      alignmentHorizontal="center"
+      size="lg"
+      text="we will come back to you with a price and a timeframe, usually within a day or two. if it is urgent, email us at [info@bandhan.co.nz](mailto:info@bandhan.co.nz)."
+    />
+    <div class="thanks-actions">
+      <Button
+        text="back to the shop"
+        link="/shop/"
+        variant="primary"
+        size="md"
+      />
+      <Button
+        text="back home"
+        link="/"
+        variant="tertiary"
+        size="md"
+      />
+    </div>
+  </CustomSection>
+</Page>
+
+<style is:global>
+  @layer page-sections {
+    .thanks-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--spacing-md);
+      justify-content: center;
+      margin-top: var(--spacing-2xl);
+    }
+  }
+</style>

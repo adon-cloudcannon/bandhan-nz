@@ -1,0 +1,210 @@
+---
+import Button from "@core-elements/button/Button.astro";
+import Heading from "@core-elements/heading/Heading.astro";
+import SimpleText from "@core-elements/simple-text/SimpleText.astro";
+import Text from "@core-elements/text/Text.astro";
+import footerData from "@data/footer.json";
+import mainNavData from "@data/mainNav.json";
+import Page from "@layouts/Page.astro";
+import CustomSection from "@page-sections/builders/custom-section/CustomSection.astro";
+import ProductGrid from "@page-sections/commerce/product-grid/ProductGrid.astro";
+import { catalogue, productPhotos, type Product } from "@utils/products";
+import ImageCarousel from "@wrappers/image-carousel/ImageCarousel.astro";
+import Split from "@wrappers/split/Split.astro";
+
+const ENQUIRY_EMAIL = "info@bandhan.co.nz";
+
+export async function getStaticPaths() {
+  const { catalogue: all } = await import("@utils/products");
+
+  return all
+    .filter((product) => product.id)
+    .map((product) => ({ params: { id: product.id }, props: { product } }));
+}
+
+const { product } = Astro.props as { product: Product };
+
+const photos = productPhotos(product);
+const name = String(product.name ?? "");
+const price = String(product.price ?? "");
+const badge = String(product.badge ?? "");
+
+const carouselImages = photos.map((photo) => ({
+  source: photo.source,
+  alt: photo.alt || name,
+  positionVertical: "center",
+  positionHorizontal: "center",
+}));
+
+const enquiryLink = `mailto:${ENQUIRY_EMAIL}?subject=${encodeURIComponent(`enquiry: ${name}`)}`;
+
+/** A few more from the same collection, so a dead end is never reached. */
+const alsoIds = catalogue
+  .filter((other) => other.collection === product.collection && other.id !== product.id)
+  .slice(0, 3)
+  .map((other) => String(other.id));
+
+const collectionLabel = String(product.collection ?? "").replace(/-/g, " ");
+---
+
+<Page
+  title={name}
+  description={`${name}, ${price}. ${product.description ?? ""} handmade by bandhan in aotearoa new zealand.`}
+  image={photos[0]?.source}
+  mainNav={mainNavData}
+  footer={footerData}
+>
+  <CustomSection
+    maxContentWidth="xl"
+    paddingHorizontal="lg"
+    paddingVertical="2xl"
+    backgroundColor="base"
+    class="product-detail"
+  >
+    <a
+      class="product-back"
+      href="/shop/"
+    >
+      <span aria-hidden="true">&larr;</span> back to the shop
+    </a>
+
+    <Split
+      distributionMode="half"
+      alignmentVertical="start"
+      minSplitWidth={820}
+      gap="2xl"
+      class="product-detail-split"
+    >
+      <Fragment slot="first">
+        {
+          carouselImages.length > 0 && (
+            <ImageCarousel
+              label={`photos of ${name}`}
+              images={carouselImages}
+              showArrows={carouselImages.length > 1}
+              loop={true}
+              aspectRatio="square"
+              sizes="(max-width: 820px) 100vw, 560px"
+              widths={[480, 800, 1200]}
+            />
+          )
+        }
+      </Fragment>
+
+      <Fragment slot="second">
+        <div class="product-detail-body">
+          <SimpleText
+            class="eyebrow"
+            text={collectionLabel}
+          />
+          <Heading
+            level="h1"
+            size="xl"
+            alignmentHorizontal="start"
+          >
+            {name}
+          </Heading>
+          <p class="product-detail-price">
+            {price}
+            {badge && <span class="product-detail-badge">{badge}</span>}
+          </p>
+          <Text
+            class="product-detail-description"
+            text={String(product.description ?? "")}
+            size="lg"
+          />
+          <Button
+            class="product-detail-enquire"
+            text={`enquire about ${name}`}
+            link={enquiryLink}
+            iconName="envelope"
+            iconPosition="before"
+            variant="primary"
+            size="md"
+          />
+          <p class="product-detail-note">
+            everything is made by hand to order, so tell us the colours and sizes you have in mind
+            and we will come back with a price and a timeframe. free shipping on orders $100 and
+            over.
+          </p>
+        </div>
+      </Fragment>
+    </Split>
+  </CustomSection>
+
+  {
+    alsoIds.length > 0 && (
+      <ProductGrid
+        sectionLabel="more like this"
+        eyebrow={`more ${collectionLabel}`}
+        heading="you might also like"
+        productIds={alsoIds}
+        showPhotoGallery={false}
+        linkToProduct={true}
+        enquiryEmail=""
+        minItemWidth={240}
+        maxItemWidth={340}
+        maxContentWidth="xl"
+        backgroundColor="surface"
+        paddingVertical="4xl"
+      />
+    )
+  }
+</Page>
+
+<style is:global>
+  @layer page-sections {
+    .product-back {
+      color: var(--color-text-muted);
+      display: inline-block;
+      font-size: var(--font-size-sm);
+      margin-bottom: var(--spacing-lg);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--color-brand);
+        text-decoration: underline;
+      }
+    }
+
+    .product-detail-split {
+      margin-top: 0;
+    }
+
+    .product-detail-body > .heading {
+      margin-top: var(--spacing-xs);
+    }
+
+    .product-detail-price {
+      align-items: center;
+      color: var(--color-brand);
+      display: flex;
+      flex-wrap: wrap;
+      font-size: var(--font-size-xl);
+      font-weight: 600;
+      gap: var(--spacing-md);
+      margin: 0 0 var(--spacing-md);
+    }
+
+    .product-detail-badge {
+      background-color: var(--color-badge-bg);
+      border-radius: var(--radius-full);
+      color: var(--color-badge-text);
+      font-size: var(--font-size-xs);
+      letter-spacing: 0.04em;
+      padding: 0.35em 0.85em;
+    }
+
+    .product-detail-note {
+      border-top: 1px solid var(--color-border-subtle);
+      color: var(--color-text-muted);
+      font-size: var(--font-size-sm);
+      margin-top: var(--spacing-xl);
+      padding-top: var(--spacing-md);
+    }
+
+    .product-detail-enquire {
+      margin-top: var(--spacing-lg);
+    }
+  }
+</style>
